@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1882-process-tasks-using-servers](https://github.com/RoshanBiswal69/Data-Structures-Algorithms/tree/master/1882-process-tasks-using-servers) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RoshanBiswal69/Data-Structures-Algorithms/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/RoshanBiswal69/Data-Structures-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/RoshanBiswal69/Data-Structures-Algorithms/tree/master/2256-minimum-average-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/RoshanBiswal69/Data-Structures-Algorithms/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/RoshanBiswal69/Data-Structures-Algorithms/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/RoshanBiswal69/Data-Structures-Algorithms/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
@@ -836,6 +837,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1603-running-sum-of-1d-array](https://github.com/RoshanBiswal69/Data-Structures-Algorithms/tree/master/1603-running-sum-of-1d-array) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/RoshanBiswal69/Data-Structures-Algorithms/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1833-find-the-highest-altitude](https://github.com/RoshanBiswal69/Data-Structures-Algorithms/tree/master/1833-find-the-highest-altitude) |
+| [2256-minimum-average-difference](https://github.com/RoshanBiswal69/Data-Structures-Algorithms/tree/master/2256-minimum-average-difference) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/RoshanBiswal69/Data-Structures-Algorithms/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
